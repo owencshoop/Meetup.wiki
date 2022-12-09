@@ -1,3 +1,5 @@
+# Meetup Store State:
+````
 store = {
   session: {},
   groups: {
@@ -44,4 +46,5 @@ store = {
       Attendees: [attendeeData],
     },
   },
-};
+}
+````
