@@ -1,0 +1,1 @@
+![Database Schema](https://raw.githubusercontent.com/owencshoop/Meetup/main/meetup_dbdiagram.png)
